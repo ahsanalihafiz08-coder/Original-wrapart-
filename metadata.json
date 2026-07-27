@@ -1,0 +1,6 @@
+{
+  "name": "WRAPART - Vehicle Wrapping & Styling Birmingham",
+  "description": "High-converting modern website for WRAPART - Birmingham's premier vehicle wrapping, window tinting, PPF, and fleet graphics studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

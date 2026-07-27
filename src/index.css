@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+html, body {
+  scroll-behavior: smooth;
+  text-rendering: optimizeSpeed;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Base background & overflow control */
+body {
+  overflow-x: hidden;
+  background-color: #0a0a0a;
+}
+
+/* Fix Floating Action Buttons Alignment */
+.floating-action-container,
+.fixed-bottom-right-widgets,
+.chat-widget-wrapper {
+  position: fixed !important;
+  bottom: 24px !important; /* Shifts buttons up from the bottom edge */
+  right: 24px !important;  /* Shifts buttons inward from the right edge */
+  z-index: 9999 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+  align-items: flex-end !important;
+}
+
+.floating-btn,
+.whatsapp-float,
+.phone-float,
+.ai-chat-btn {
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: 50% !important;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+  transition: transform 0.2s ease-in-out !important;
+}
+
+.floating-btn:hover {
+  transform: scale(1.08) !important;
+}
+
+/* Fix Web Performance and Scrolling Lag */
+img, iframe, svg, video {
+  content-visibility: auto;
+  will-change: transform;
+}
+
+/* Off-screen section performance rendering optimization */
+section:not(#hero) {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 700px;
+}
+
+/* Hardware acceleration utility classes for sticky/fixed elements & cards */
+.hardware-accelerated {
+  transform: translateZ(0);
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+.card-composite {
+  transform: translate3d(0, 0, 0);
+  backface-visibility: hidden;
+  will-change: transform;
+}
+
+/* Hide scrollbar for custom horizontal sliders */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+
+
